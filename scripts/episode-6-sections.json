@@ -1,0 +1,120 @@
+[
+ {
+  "title": "IED Episode 6",
+  "subtitle": "Imitation learning + Cardboard + Whack-a-Mole + Blender",
+  "bullets": [
+   "Week 4 — the final theory week",
+   "Imitation learning: copy a recorded player",
+   "Google Cardboard: affordable mobile VR",
+   "Whack-a-Mole: quick reflex and timing",
+   "Blender: free 3D modelling, Lecture 10"
+  ],
+  "narration": "Welcome to I E D revision, episode six: week four, the final theory week. Today has four blocks. First, imitation learning, where an agent learns by copying a recorded player instead of discovering everything through rewards. Second, Google Cardboard, the affordable mobile V R platform, and the exact S D K the exam wants. Third, the Whack-a-Mole game and how its random moles are built. And fourth, Blender, the free three D modelling software from Lecture ten, including the Mirror modifier, Emulate Numpad, and the keys. I will flag every trap."
+ },
+ {
+  "title": "Imitation learning — the idea",
+  "subtitle": "Mimic recorded player behaviour, don't rediscover it.",
+  "bullets": [
+   "Trains agent by mimicking recorded player behaviour",
+   "Instead of discovering everything through rewards",
+   "Useful when rewards are hard to design",
+   "Useful when task is easy for a human to demonstrate",
+   "TRAP: goal is NOT creating 3D models or UI"
+  ],
+  "narration": "Imitation learning trains an agent by mimicking recorded player behaviour, instead of discovering everything through rewards. That sentence is almost word for word the correct option in the portal question, so learn it as a sentence. When is it useful? Two cases. One, when rewards are hard to design: you cannot easily write a reward function for good behaviour, but a human can simply show it. Two, when the task is easy for a human to demonstrate. Trap alert: the wrong options say the goal is to create three D models, imitate user interface elements, or create physics simulations. None of those. The goal is always: train agents by mimicking recorded player behaviour."
+ },
+ {
+  "title": "Recording the demo",
+  "subtitle": "Recording a player demo is THE critical step.",
+  "bullets": [
+   "1. Add a Demonstration Recorder to the agent",
+   "2. Tick Record",
+   "3. Switch to Heuristic control — you play it",
+   "4. Play the task; a .demo file is saved",
+   "5. Point trainer config at the demo, then train",
+   "Critical step = recording a player demo"
+  ],
+  "narration": "The steps, in order. One: add a Demonstration Recorder component to the agent. Two: tick Record. Three: switch the agent to Heuristic control, which means you, the human, control it. Four: play the task yourself. A dot demo file is saved: that recording is the demonstration. Five: point the trainer config at the demo file and train. Now the exam trap. Which step is critical in imitation learning? Recording a player demo. Not generating terrain, not ray tracing, not compiling assets. Without the recording there is nothing to imitate, so recording the player demo is always the critical step. Remember the file extension too: demonstrations are dot demo, while the trained model from episode five was dot onnx."
+ },
+ {
+  "title": "Behavioral Cloning vs GAIL",
+  "subtitle": "BC copies actions. GAIL rewards looking like the demo.",
+  "bullets": [
+   "Behavioral Cloning (BC): copy demonstrator's action",
+   "…for each observation, like supervised learning",
+   "GAIL: Generative Adversarial Imitation Learning",
+   "GAIL discriminator rewards behaving like the demo",
+   "behavioral_cloning:",
+   "  demo_path: Demos/MyDemo.demo",
+   "  strength: 0.5    steps: 150000"
+  ],
+  "narration": "Two ways to learn from that demo. Behavioral Cloning, or B C: the agent learns, like supervised learning, to copy the demonstrator's action for each observation. Same situation in, same action out. It is basically supervised learning where the demo provides the labels. GAIL is different. GAIL stands for Generative Adversarial Imitation Learning. There, a discriminator rewards the agent when it behaves like the demo, so the agent learns to act in a way the discriminator cannot tell apart from the recording. Memory hook: cloning copies actions, GAIL rewards resemblance. On screen is the config shape: under behavioral cloning, demo path points to the dot demo file, strength sets how strongly cloning influences training, and steps sets how long it trains."
+ },
+ {
+  "title": "Benefit and limit",
+  "subtitle": "Replicates the player — including the player's ceiling.",
+  "bullets": [
+   "Benefit: AI replicates the player's actions",
+   "Benefit: often learns faster",
+   "Limit: cannot easily beat the demonstrator",
+   "Limit: poor demos give poor behaviour",
+   "Portal answer: 'enable AI to replicate player's actions'"
+  ],
+  "narration": "The benefit and the limit are two sides of one coin. The benefit: the A I replicates the player's actions, and it often learns faster than pure reward based training, because the demo shows it good behaviour from the start. The portal phrasing is: to enable the A I to replicate the player's actions. The limit: it cannot easily beat the demonstrator. If you only copy someone, their skill is your ceiling. And poor demos give poor behaviour: record sloppy play and the agent faithfully learns sloppy play. So if a question asks the benefit of a demo recording, answer replicate the player's actions, never render high resolution graphics or analyse textures."
+ },
+ {
+  "title": "Google Cardboard VR",
+  "subtitle": "Affordable mobile VR. Google VR SDK. Gaze to select.",
+  "bullets": [
+   "Folded-cardboard viewer with lenses + smartphone",
+   "Phone shows split-screen images: affordable mobile VR",
+   "Unity tool: Google VR SDK (GVR)",
+   "NOT SteamVR / Oculus Integration / HTC Vive SDK",
+   "Test on Android or iOS smartphone; gyroscope = 3DoF",
+   "Gaze reticle (centre dot) + button press or tap selects",
+   "Editor emulator: test head movement with the mouse"
+  ],
+  "narration": "Now Google Cardboard. A folded cardboard viewer with lenses; a smartphone slots in, showing split screen images. Its main use, in the portal's exact words, is affordable mobile V R experiences. Not A R applications, not high end desktop V R, not console V R. In Unity, the essential tool is the Google V R S D K, called G V R. Trap alert: Steam V R, Oculus Integration and the H T C Vive S D K all target other hardware. For Cardboard, it is always Google V R. You build and test on an Android or i O S smartphone placed in the viewer, and the phone's gyroscope gives head rotation only: three D o F, as in episode one. Interaction is by gaze: a small reticle, a dot in the centre of your view, points at objects, and a button press or tap selects. Before building, the editor emulator lets you test head movement with the mouse."
+ },
+ {
+  "title": "Whack-a-Mole",
+  "subtitle": "Quick reflex and timing. Random hole, hit it fast.",
+  "bullets": [
+   "Gameplay: quick reflex and timing interaction",
+   "Moles pop out of holes at random times",
+   "Hit the mole before it hides; each hit adds score",
+   "A mole object per hole",
+   "Coroutine or timer + Random.Range picks random hole",
+   "Hit detection method + score variable + UI text"
+  ],
+  "narration": "Whack-a-Mole is a quick reflex and timing game. That phrase is the portal answer, so say it exactly: quick reflex and timing interaction. Not survival combat, not exploration, not puzzle solving. Moles pop out of holes at random times, the player hits them before they hide, and each hit adds to the score. The building blocks: a mole object for each hole; a coroutine or timer that chooses a random hole using Random dot Range, which is what makes the moles unpredictable; a hit detection method; a score variable; and a U I text to show the score. If a question asks what drives the random popping up, answer Random dot Range with a timer or coroutine, never the Asset Store, a shader, or Blender."
+ },
+ {
+  "title": "Blender essentials",
+  "subtitle": "Free, open-source, Lecture 10. Mirror = symmetry.",
+  "bullets": [
+   "Free, open-source 3D modelling (Lecture 10)",
+   "Model, texture, animate → export .fbx into Unity",
+   "Mirror modifier: one half mirrored = symmetry",
+   "Emulate Numpad: Edit → Preferences → Input",
+   "…number row acts as numpad: camera views, regular keyboard",
+   "Keys: G grab, R rotate, S scale, Tab mode, E extrude",
+   "Blender up axis = Z; Unity up axis = Y"
+  ],
+  "narration": "Finally, Blender. It is free, open source three D modelling software, introduced in Lecture ten. Lock it in: Lecture ten, Blender. You model, texture and animate objects in Blender, then export them, commonly as dot F B X files, into Unity. Two features get their own questions. The Mirror modifier models one half and mirrors it, creating symmetry. If the question says symmetry, the answer is mirroring, not layering, shading or texturing. Emulate Numpad, found under Edit, Preferences, Input, makes the number row work like a numpad, so you can control camera views with a regular keyboard. It does not change model colour or animate objects. The common keys: G to grab or move, R to rotate, S to scale, Tab to switch between Edit and Object mode, and E to extrude. And one axis trap: Blender's up axis is Z, while Unity's up axis is Y."
+ },
+ {
+  "title": "Rapid recall",
+  "subtitle": "Pause the video. Answer out loud. Then check.",
+  "bullets": [
+   "Imitation learning goal? → Mimic recorded player behaviour",
+   "Critical step? → Recording a player demo (.demo)",
+   "BC vs GAIL? → Copy actions vs discriminator reward",
+   "Cardboard SDK? → Google VR SDK (GVR)",
+   "Cardboard use + test device? → Affordable mobile VR, smartphone",
+   "Whack-a-Mole gameplay? → Quick reflex and timing",
+   "Blender symmetry + numpad? → Mirror, Emulate Numpad"
+  ],
+  "narration": "Rapid recall. Pause after each question and answer out loud. The primary goal of imitation learning? To train agents by mimicking recorded player behaviour. The critical step? Recording a player demo, saved as a dot demo file. Behavioral Cloning versus GAIL? Cloning copies the demonstrator's actions; GAIL's discriminator rewards behaving like the demo. The benefit of a demo recording? It enables the A I to replicate the player's actions, though it cannot easily beat the demonstrator. The essential tool for Cardboard games in Unity? The Google V R S D K, G V R. Cardboard's main use and test hardware? Affordable mobile V R, tested on an Android or i O S smartphone. Whack-a-Mole gameplay? Quick reflex and timing. The three D modelling software from Lecture ten? Blender. Symmetry in Blender? Mirroring. Emulate Numpad helps with what? Controlling camera views using a regular keyboard. That is week four covered. Next, episode seven: rapid fire through all forty portal questions."
+ }
+]

@@ -1,0 +1,124 @@
+[
+ {
+  "title": "IED Episode 7",
+  "subtitle": "Rapid-fire: all 40 portal MCQs",
+  "bullets": [
+   "All 40 SWAYAM assignment MCQs, Weeks 1–4",
+   "Pause after each question, answer out loud",
+   "Then hear the answer + one-line reason",
+   "In all 40, correct answer was NEVER 'None of these'",
+   "Ends with fill-in-the-blank greatest hits"
+  ],
+  "narration": "Welcome to I E D revision, episode seven: rapid fire through all forty Swayam assignment questions, weeks one to four, ten each, in the original order. This is the highest yield episode, because exam questions are often these or close rewrites. Here is how to use it. I ask the question, then I say pause. Actually pause the audio, answer out loud, then press play and check yourself against the answer and the one line reason. One pattern worth knowing before we start: in all forty questions, the correct answer was never none of these. Keep that in your pocket. We finish with seven fill in the blank greatest hits. Week one, questions one to five."
+ },
+ {
+  "title": "Week 1 — Q1 to Q5",
+  "subtitle": "VR history and the cost-savings trap.",
+  "bullets": [
+   "Q1: Sensorama inventor? -> Morton Heilig",
+   "Q2: Aspen Movie Map contribution? -> 'Surrogate Travel' using photographs",
+   "Q3: 'Cardboard' VR company? -> Google",
+   "Q4: Luckey headset, acquired by Facebook? -> Oculus Rift",
+   "Q5: NOT an advantage of VR? -> Guaranteed cost savings"
+  ],
+  "narration": "Week one, question one. Who is considered the inventor of the first multimedia V R device known as the Sensorama? Pause. Morton Heilig. He built it in the early nineteen sixties: a booth with three D film, sound, vibration, wind and smells. Question two. What was the key contribution of the Aspen Movie Map, developed by M I T in nineteen seventy eight? Pause. It enabled a surrogate travel experience using photographs: pictures of Aspen streets let users drive through the town virtually. Question three. Which company introduced the Cardboard V R solution to make V R more affordable? Pause. Google, in twenty fourteen: a cheap cardboard viewer plus a smartphone. Question four. Which V R headset was created by Palmer Luckey and later acquired by Facebook? Pause. The Oculus Rift. Question five. Which of the following is not typically considered an advantage of using V R? Pause. Guaranteed cost savings. V R can lower costs, but savings are not guaranteed because hardware and content cost money."
+ },
+ {
+  "title": "Week 1 — Q6 to Q10",
+  "subtitle": "Applications, sickness, Sutherland, Unity Editor.",
+  "bullets": [
+   "Q6: Engineering reviews earlier? -> Automotive",
+   "Q7: Major VR disadvantage? -> Simulator sickness in some users",
+   "Q8: Sutherland 1968 device? -> The Sword of Damocles",
+   "Q9: High-stress policing training? -> Law enforcement",
+   "Q10: Unity Editor best described as? -> Development environment for creating VR applications"
+  ],
+  "narration": "Week one, question six. Which industry uses V R to hold engineering reviews earlier in the design process? Pause. Automotive. Car makers review engineering and design in V R before building physical prototypes. Question seven. What is a major disadvantage associated with V R systems? Pause. Simulator sickness in some users: nausea from the mismatch between what the eyes see and what the inner ear feels. Question eight. Which device did Ivan Sutherland develop in nineteen sixty eight, one of the first A R and V R headsets? Pause. The Sword of Damocles. Question nine. Which V R application helps train personnel in high stress scenarios like policing? Pause. Law enforcement: officers train for high stress situations safely and repeatably. Question ten. Which best describes the Unity Editor? Pause. A development environment for creating V R applications. Week two: Unity and C sharp."
+ },
+ {
+  "title": "Week 2 — Q1 to Q5",
+  "subtitle": "C#, loops, Prefabs, methods, GetKeyDown.",
+  "bullets": [
+   "Q1: Unity scripting language? -> C#",
+   "Q2: Execute block multiple times? -> loop",
+   "Q3: Reuse GameObjects like meteors? -> Prefabs",
+   "Q4: Main purpose of a method? -> Organize code into reusable blocks",
+   "Q5: Jump when key pressed? -> Input.GetKeyDown()"
+  ],
+  "narration": "Week two, question one. In Unity, which language is primarily used for scripting? Pause. C sharp. Question two. Which C sharp structure is used to execute a block of code multiple times? Pause. A loop: for, while or foreach. Question three. What Unity feature allows you to reuse GameObjects like meteors or enemies? Pause. Prefabs. A prefab is a saved GameObject template you can reuse and spawn many times with Instantiate. Question four. What is the main purpose of a method in C sharp? Pause. To organize code into reusable blocks: a named block you can call whenever needed, instead of copy pasting. Question five. Which Unity input enables an object to jump when a key is pressed? Pause. Input dot Get Key Down. It is true on the single frame a key goes down, which suits a one time jump."
+ },
+ {
+  "title": "Week 2 — Q6 to Q10",
+  "subtitle": "Cameras, boom effect, if, Random Angle, modular code.",
+  "bullets": [
+   "Q6: Switch player camera views? -> Key-triggered camera switch",
+   "Q7: 'Boom' when prefab hits ground? -> Instantiate particle system on impact",
+   "Q8: Decision-making keyword? -> if",
+   "Q9: Many prefabs, random behaviour? -> Random Angle Script",
+   "Q10: Clean, modular code? -> Create methods for repeated tasks"
+  ],
+  "narration": "Week two, question six. What function allows the player camera to switch views in Unity? Pause. A key triggered camera switch: in Update, detect a key press and enable or disable cameras, or switch their priority. Question seven. How can you show a boom effect when a prefab hits the ground? Pause. By instantiating a particle system on impact: on collision, spawn the particle prefab at that position. Question eight. Which C sharp keyword is used to define a decision making block in code? Pause. If. Question nine. Which Unity tool helps in placing multiple prefabs with random behaviour? Pause. The Random Angle Script, the course's own script that places many prefabs with random angles and positions. Question ten. What is the best way to keep code clean and modular in Unity C sharp? Pause. Create methods for repeated tasks. Week three next: reinforcement learning and M L Agents."
+ },
+ {
+  "title": "Week 3 — Q1 to Q5",
+  "subtitle": "RL, NumPy Taxi, Q-table, ML-Agents, Academy.",
+  "bullets": [
+   "Q1: Main concept of RL? -> Learning through rewards and punishments",
+   "Q2: Taxi-v2 Q-learning library? -> NumPy",
+   "Q3: Q-table used for? -> Map state-action pairs to expected rewards",
+   "Q4: Unity ML platform? -> Unity ML-Agents",
+   "Q5: Purpose of the Academy? -> Coordinate training between agents and environments"
+  ],
+  "narration": "Week three, question one. What is the main concept behind reinforcement learning? Pause. Learning through rewards and punishments. The agent is rewarded for good actions and punished for bad ones. Question two. Which library was used in the Taxi version two environment for the Q learning demonstration? Pause. NumPy. The Q table is stored in a NumPy array; no deep learning library like Keras, TensorFlow or PyTorch is needed for a simple table. Question three. What is a Q table used for in Q learning? Pause. To map state action pairs to expected rewards. One row per state, one column per action, and each cell is the expected reward of that pair. Question four. Which platform is used in Unity for integrating machine learning into games? Pause. Unity M L Agents, the toolkit for training agents inside Unity. Question five. What is the purpose of the Academy in Unity M L Agents? Pause. To coordinate training between agents and environments, in the course's own words."
+ },
+ {
+  "title": "Week 3 — Q6 to Q10",
+  "subtitle": "Taxi goal, reward logic, training, shader trap, .onnx.",
+  "bullets": [
+   "Q6: AI Taxi goal? -> Pick up and drop off passengers efficiently",
+   "Q7: Reward the agent how? -> Setting reward logic in the environment",
+   "Q8: Purpose of training a model? -> Agent learns behaviour from experience",
+   "Q9: NOT a training pipeline step? -> Compiling a shader",
+   "Q10: Trained model file type? -> .onnx"
+  ],
+  "narration": "Week three, question six. In the A I Taxi Challenge, what was the goal of the trained taxi? Pause. To pick up and drop off passengers efficiently, reaching the right destination in as few steps as possible. Question seven. In Unity M L Agents, how do you reward the agent for desired behaviour? Pause. By setting reward logic in the environment, in the agent's code with Add Reward or Set Reward. Question eight. What is the purpose of training a model in Unity M L Agents? Pause. To enable the agent to learn behaviour from experience, over many episodes. Question nine. Which is not typically a step in the M L Agents training pipeline? Pause. Compiling a shader. Creating a scene, generating a build, and training the model are pipeline steps; shader compiling is graphics work. Question ten. What file type is typically used to run a trained model? Pause. Dot onnx. The trained model is exported as a dot onnx file and assigned to Behavior Parameters to run. Final week: imitation learning, Cardboard and Blender."
+ },
+ {
+  "title": "Week 4 — Q1 to Q5",
+  "subtitle": "Imitation learning, GVR, Cardboard, Whack-a-Mole.",
+  "bullets": [
+   "Q1: Imitation learning goal? -> Train agents by mimicking recorded player behaviour",
+   "Q2: Critical step? -> Recording a player demo",
+   "Q3: Cardboard VR tool? -> Google VR SDK (GVR)",
+   "Q4: Google Cardboard main use? -> Affordable mobile VR experiences",
+   "Q5: Whack-a-Mole gameplay? -> Quick reflex and timing interaction"
+  ],
+  "narration": "Week four, question one. What is the primary goal of imitation learning in Unity M L Agents? Pause. To train agents by mimicking recorded player behaviour. Question two. Which is a critical step in imitation learning? Pause. Recording a player demo. You must record the demo first; the agent then learns from that recording. Question three. Which tool is essential for developing Cardboard V R games in Unity? Pause. The Google V R S D K, G V R. Steam V R, Oculus Integration and the H T C Vive S D K target other hardware. For Cardboard it is always Google. Question four. What is the main use of the Google Cardboard platform? Pause. Affordable mobile V R experiences: a cardboard viewer plus a smartphone. Question five. In the Whack-a-Mole Unity game, what kind of gameplay is being simulated? Pause. Quick reflex and timing interaction: hit the mole before it hides. Say the phrase exactly: quick reflex and timing."
+ },
+ {
+  "title": "Week 4 — Q6 to Q10",
+  "subtitle": "Blender, mirroring, Emulate Numpad, demo benefit, phone.",
+  "bullets": [
+   "Q6: Lecture 10 3D modelling software? -> Blender",
+   "Q7: Blender symmetry feature? -> Mirroring",
+   "Q8: Emulate Numpad helps? -> Controlling camera views using a regular keyboard",
+   "Q9: Benefit of demo recording? -> Enable AI to replicate the player's actions",
+   "Q10: Test Cardboard apps on? -> Android/iOS smartphone"
+  ],
+  "narration": "Week four, question six. Which software is introduced for three D modelling in Lecture ten? Pause. Blender, free and open source. Lecture ten means Blender. Question seven. What Blender feature is used to create symmetry in three D models? Pause. Mirroring: the Mirror feature models one half and mirrors it to create symmetry. Question eight. What does the Emulate Numpad setting in Blender help with? Pause. Controlling camera views using a regular keyboard: the number row acts as a numpad, so you can change camera views without one. Question nine. What is the benefit of using a demo recording in imitation learning? Pause. To enable the A I to replicate the player's actions: the demo lets the A I see exactly what the player did. Question ten, the last of the forty. Which hardware platform is typically used to test Google Cardboard apps? Pause. An Android or i O S smartphone, placed inside the viewer. That is all forty. Now seven fill in the blank greatest hits."
+ },
+ {
+  "title": "Fill-in-the-blank greatest hits",
+  "subtitle": "Seven blanks that cover every week.",
+  "bullets": [
+   "1962 first multimedia VR device? -> Sensorama",
+   "Sutherland's 1968 HMD? -> The Sword of Damocles",
+   "Unity scripts inherit from? -> MonoBehaviour",
+   "Saved, reusable GameObject template? -> Prefab",
+   "Component for gravity and forces? -> Rigidbody",
+   "Creates a copy of a prefab at runtime? -> Instantiate",
+   "Trained ML-Agents model file? -> .onnx"
+  ],
+  "narration": "Fill in the blank greatest hits. Same rule: pause, answer, check. One. The blank, from nineteen sixty two, invented by Morton Heilig, is the first multimedia V R device. Pause. Sensorama. Two. Ivan Sutherland built the head mounted display called blank in nineteen sixty eight. Pause. The Sword of Damocles. Three. Unity scripts inherit from the blank class. Pause. MonoBehaviour. Four. A saved, reusable GameObject template is called a blank. Pause. Prefab. Five. A blank component lets an object obey gravity and forces. Pause. Rigidbody. Six. Blank, with brackets, creates a copy of a prefab at runtime. Pause. Instantiate. Seven. A trained M L Agents model is saved as a blank file. Pause. Dot onnx. If you answered all forty questions and these seven blanks out loud without peeking, the portal layer of this exam is yours. Re-run this episode the night before, and any question you miss, go back to that topic's episode. Good luck, Aalekh. You have got this."
+ }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "bullets": [
+      "Unity script = C# class inheriting from MonoBehaviour",
+      "MonoBehaviour lets you attach it to a GameObject",
+      "public variables appear in the Inspector",
+      "Set them in the Editor, no code editing needed",
+      "Example: public GameObject meteorPrefab;  // prefab slot"
+    ],
+    "narration": "Episode three: Unity scripting and Prefabs, still week two. A Unity script is a C sharp class that inherits from Mono Behaviour. That inheritance is what lets you attach the script to a GameObject as a component. Fill in the blank alert: Unity scripts inherit from the Mono Behaviour class. One practical consequence matters for the exam. Public variables appear in the Inspector, so you can set them in the Editor without editing code. The classic example is a prefab slot: a public GameObject field where you drag your meteor prefab in. So if a question asks how a variable appears in the Inspector, the answer is, declare it public. Private variables stay hidden.",
+    "subtitle": "Unity scripting + Prefabs",
+    "title": "IED Episode 3"
+  },
+  {
+    "bullets": [
+      "Awake() — when the object loads (before Start)",
+      "Start() — once, before the first frame",
+      "Update() — every frame (input, movement)",
+      "FixedUpdate() — fixed time steps (physics)",
+      "LateUpdate() — after all Update calls (cameras)"
+    ],
+    "narration": "Now the lifecycle: the methods Unity calls for you, in order. Awake runs when the object loads, before Start. Start runs once, before the first frame. Use it for setup. Update runs every frame, and that is where input and movement live. Fixed Update runs at fixed time steps, and it belongs to physics. Late Update runs after all Update calls, which makes it perfect for cameras that follow a moving player. Trap alert: Start and Update are the pair the exam separates. Start once at the beginning. Update every frame. If a question asks which method runs once per frame, never pick Start. Memory hook: Awake loads, Start sets up, Update repeats, Fixed does physics, Late follows last.",
+    "subtitle": "Awake, then Start, then Update forever.",
+    "title": "Lifecycle I — setup + frames"
+  },
+  {
+    "bullets": [
+      "OnCollisionEnter(Collision c) — two solid colliders hit",
+      "OnTriggerEnter(Collider c) — enters an 'Is Trigger' collider",
+      "OnDestroy() — when the object is destroyed",
+      "Collision = physically bounces objects",
+      "Trigger = reports overlap, does not block",
+      "At least one object needs a Rigidbody for messages to fire"
+    ],
+    "narration": "Lifecycle part two: contact. On Collision Enter fires when two solid colliders hit each other. A collision physically bounces objects. On Trigger Enter fires when something enters a collider marked Is Trigger. A trigger just reports the overlap, without blocking anything, like walking through an invisible checkpoint. That Is Trigger tick box is the detail the exam tests. On Destroy runs when the object is destroyed. One condition people forget: at least one of the two objects needs a Rigidbody, or these messages never fire at all. Memory hook: collision blocks and bounces, trigger watches and reports. If the question says solid colliders hitting, answer On Collision Enter. If it says Is Trigger, answer On Trigger Enter.",
+    "subtitle": "Collision bounces. Trigger only reports.",
+    "title": "Lifecycle II — hits + triggers"
+  },
+  {
+    "bullets": [
+      "Time.deltaTime = time since the last frame",
+      "Multiply movement by it → speed ignores frame rate",
+      "Input.GetKeyDown(KeyCode.Space) — true only on press frame",
+      "Input.GetKey — true every frame while held",
+      "Input.GetAxis(\"Horizontal\") — smooth value, -1 to 1"
+    ],
+    "narration": "Two tools you will use in every script. Time dot delta Time is the time since the last frame. Multiply your movement by it, and your speed no longer depends on frame rate, so the game moves the same on a fast machine and a slow one. Now input, and this is a guaranteed portal question. Input dot Get Key Down is true only on the single frame the key goes down. That makes it right for one time actions, like a jump. Input dot Get Key is true every frame while the key is held. Input dot Get Axis gives a smooth value from minus one to one, for continuous movement like steering. Trap alert: for jumping on a key press, the answer is always Get Key Down, never Get Axis, Touch or Swipe.",
+    "subtitle": "Frame-rate-proof movement, one-press jumps.",
+    "title": "deltaTime + Input"
+  },
+  {
+    "bullets": [
+      "transform.Translate(...) — move   •   transform.Rotate(...) — turn",
+      "rigidbody.AddForce(...) — physics push",
+      "GetComponent<Rigidbody>() — fetch component on same object",
+      "Debug.Log(...) — print to the Console",
+      "other.CompareTag(\"Target\") — check an object's tag"
+    ],
+    "narration": "Your script toolbox, five calls to recognise on sight. Transform dot Translate moves an object. Transform dot Rotate turns it. Rigid body dot Add Force gives it a physics push, so gravity and collisions still apply, unlike teleporting it with Translate. Get Component fetches another component on the same object, for example Get Component Rigid body, so your script can push the body it is attached to. Debug dot Log prints a message to the Console, your main way of checking what your code is doing. And tags label objects, so other dot Compare Tag, with Target in quotes, asks: is the thing I just hit the target? Move with Translate, push with Add Force, fetch with Get Component, check with Debug dot Log, identify with Compare Tag.",
+    "subtitle": "Move it, push it, fetch it, log it, tag it.",
+    "title": "Script toolbox"
+  },
+  {
+    "bullets": [
+      "Prefab = saved GameObject template (components + settings)",
+      "Make one: drag Hierarchy object → Project window",
+      "Instantiate(...) — spawn a copy at runtime",
+      "Destroy(gameObject) — remove an object",
+      "Change the prefab once → every copy follows",
+      "Use for: meteors, enemies, bullets, explosions"
+    ],
+    "narration": "Now Prefabs, the biggest week two topic. A Prefab is a saved GameObject, with its components and settings, that works as a reusable template. You make one by dragging an object from the Hierarchy into the Project window. At runtime, Instantiate spawns a copy of it, and Destroy removes an object from the scene. The power move: change the prefab once, and every copy follows. Use prefabs for anything that repeats: meteors, enemies, bullets and explosion effects. Portal trap alert: the feature that lets you reuse GameObjects like meteors or enemies is Prefabs. The distractors are Clones, Templates and Instances. All three sound right, and all three are wrong. In Unity vocabulary, it is always Prefabs, spawned with Instantiate, removed with Destroy.",
+    "subtitle": "One template. Unlimited copies. Edit once.",
+    "title": "Prefabs"
+  },
+  {
+    "bullets": [
+      "Boom: Instantiate particle-system prefab on impact",
+      "In OnCollisionEnter: spawn explosion, Destroy(gameObject)",
+      "Random Angle Script — prefabs, random rotation/position",
+      "Random.Range(min, max) — the randomness source",
+      "Cycling cameras: key press → enable one, disable others"
+    ],
+    "narration": "Three course patterns, each one a portal question. First, the boom effect. When a prefab hits the ground, you instantiate a particle system prefab at the impact point. In On Collision Enter: spawn the explosion at the object's position, then Destroy the object. Second, the Random Angle Script. It places multiple prefabs with random rotation and position, using Random dot Range between a minimum and a maximum. That is the tool for multiple prefabs with random behaviour. Third, cycling cameras. Keep several cameras in the scene, and when a key is pressed, enable one and disable the others. Trap alert: Scene Manager dot Load Scene loads a whole new scene, and Transform dot Rotate just turns an object. Neither switches your camera view. The answer is a key triggered camera switch.",
+    "subtitle": "Three course patterns, three portal questions.",
+    "title": "Boom, random, cameras"
+  },
+  {
+    "bullets": [
+      "UI objects live under a Canvas",
+      "Button OnClick → calls a public method in your script",
+      "SceneManager.LoadScene — start game / change scene",
+      "Coroutine: code waits without freezing the game",
+      "yield return new WaitForSeconds(2f);  // pause 2 seconds",
+      "Coroutine method returns IEnumerator"
+    ],
+    "narration": "Menus and waiting. User interface objects live under a Canvas. A Button has an On Click event, and that event can call a public method in your script, for example to start the game, or to change scene with Scene Manager dot Load Scene. The method must be public for the button to reach it. Now coroutines. A coroutine lets code wait without freezing the whole game. Inside a method that returns I Enumerator, the line yield return new Wait For Seconds, two eff, pauses that routine for two seconds while everything else keeps running. Trap alert: there is no Wait, Sleep or Pause function for this in Unity. The exact line is yield return new Wait For Seconds. If you see that line in an option, it is the coroutine answer.",
+    "subtitle": "Buttons call methods. Coroutines wait politely.",
+    "title": "Menus + coroutines"
+  },
+  {
+    "bullets": [
+      "Unity scripting language?  →  C#",
+      "Reuse meteors/enemies?  →  Prefabs",
+      "Jump on key press?  →  Input.GetKeyDown()",
+      "Switch camera views?  →  key-triggered camera switch",
+      "Boom on impact?  →  instantiate particle system",
+      "Random prefab behaviour?  →  Random Angle Script",
+      "Clean, modular code?  →  methods for repeated tasks"
+    ],
+    "narration": "Rapid recall from the week two portal set. Pause and answer out loud. Which language is primarily used for Unity scripting? C sharp. Which structure repeats a block of code? A loop. What feature reuses GameObjects like meteors or enemies? Prefabs. Main purpose of a method? To organize code into reusable blocks. Which input makes an object jump when a key is pressed? Input dot Get Key Down. What switches the player camera view? A key triggered camera switch. How do you show a boom effect when a prefab hits the ground? Instantiate a particle system on impact. Which keyword defines a decision making block? If. Which tool places multiple prefabs with random behaviour? The Random Angle Script. And the best way to keep code clean and modular? Create methods for repeated tasks. Episode four: reinforcement learning, Q learning and the taxi.",
+    "subtitle": "Pause the video. Answer out loud. Then check.",
+    "title": "Rapid recall"
+  }
+]

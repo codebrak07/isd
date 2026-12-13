@@ -1,0 +1,124 @@
+[
+  {
+    "bullets": [
+      "Unity scripting language = C#",
+      "using System;  // namespaces we use",
+      "class Program { static void Main() { ... } }",
+      "Main = where a console program starts",
+      "Every statement ends with a semicolon ;",
+      "Case-sensitive: Main and main are different"
+    ],
+    "narration": "Welcome back. Episode two is C sharp, the language behind Unity scripting and your whole coding section. First, the skeleton. Using System brings in the namespaces we use. Everything lives inside a class. Inside that class, static void Main is where a console program starts. Console dot Write Line prints to the screen. Every statement ends with a semicolon, and C sharp is case sensitive: Main and main are different names. Trap alert: Unity scripting uses C sharp, not Java, Python or C plus plus.",
+    "subtitle": "C# for the coding section",
+    "title": "IED Episode 2"
+  },
+  {
+    "bullets": [
+      "int score = 10;  // whole numbers",
+      "float speed = 5.5f;  // decimal, needs the f suffix",
+      "double d = 5.5;  // decimal, default for 5.5",
+      "bool alive = true;  // true or false",
+      "char c = 'a';  // ONE character, single quotes",
+      "string name = \"Tango\";  // text, double quotes",
+      "int[] a = {4, 7, 1};  // array of ints"
+    ],
+    "narration": "Now data types. Int holds whole numbers, like a score of ten. Float holds decimal numbers, but it needs the eff suffix, so five point five eff. Double also holds decimals, and a plain five point five is a double by default. Bool holds only true or false. Char holds one single character, written in single quotes. String holds text, written in double quotes. And int square brackets is an array, a list of ints. Memory hook: one character, single quotes. Many characters, double quotes. Trap alert: integer is not a C sharp type. The type is called int. If integer appears as an option, it is the wrong one, or the not option they want.",
+    "subtitle": "Pick the type by what the value looks like.",
+    "title": "Data types"
+  },
+  {
+    "bullets": [
+      "7 / 2 = 3  // integer division drops the decimal",
+      "7 / 2.0 = 3.5  // one double operand = decimal answer",
+      "7 % 2 = 1   •   17 % 5 = 2  // % = remainder",
+      "Even check: n % 2 == 0",
+      "(int)3.9 = 3  // casting truncates, never rounds",
+      "10 / 4.0 = 2.5"
+    ],
+    "narration": "Here come the three arithmetic traps. Trap one, integer division. Seven divided by two equals three, not three point five, because both numbers are ints, so the decimal part is dropped. To get three point five, make one side a decimal: seven divided by two point zero. Trap two, modulus, written with the percent sign. It gives the remainder. Seven mod two is one. Seventeen mod five is two, because three fives make fifteen, leaving two. This gives you the even check you will use constantly in coding: a number n is even when n mod two equals zero. Trap three, casting. Casting three point nine to int gives three. It truncates, it chops the decimal off. It never rounds up to four.",
+    "subtitle": "The three arithmetic traps. Learn them cold.",
+    "title": "Division, modulus, casting"
+  },
+  {
+    "bullets": [
+      "Arithmetic: +  -  *  /  %",
+      "Comparison: ==  !=  <  >  <=  >=",
+      "Logical: && and   || or   ! not",
+      "Assignment: =  +=  -=  *=    •    ++ and --",
+      "= assigns a value   •   == compares two values",
+      "if / else if / else — first true branch wins",
+      "Ternary: string s = (x > 5) ? \"big\" : \"small\";"
+    ],
+    "narration": "Operators next. Arithmetic: plus, minus, multiply, divide, modulus. Comparison: double equals, not equals, less than, greater than, and the or equal versions. Logical: double ampersand means and, double pipe means or, and exclamation mark means not. Assignment shortcuts like plus equals update a variable in place, and plus plus adds one. Now the most expensive trap in C sharp. A single equals assigns a value. A double equals compares two values. Inside an if condition, you almost always want double equals. Decisions use if, else if, else. The first condition is checked first, else if only runs if the first was false, and else catches everything else. The ternary is the shortcut: condition, question mark, value if true, colon, value if false. Portal wording: the decision making keyword is if.",
+    "subtitle": "One equals assigns. Two equals compares.",
+    "title": "Operators + decisions"
+  },
+  {
+    "bullets": [
+      "for (int i = 0; i < 5; i++) — runs 5 times: i = 0,1,2,3,4",
+      "while (n > 0) — condition checked BEFORE each run",
+      "do { n++; } while (n < 3); — runs at least once",
+      "foreach (int x in arr) — visit every element",
+      "break — leave the loop immediately",
+      "continue — skip rest of this round, go to next"
+    ],
+    "narration": "Loops run a block multiple times, and that exact phrase is a portal question. The structure used to execute a block of code multiple times is a loop. The for loop is the counter. For int i equals zero, i less than five, i plus plus, runs five times, with i taking zero, one, two, three, four. Trap alert: it stops before five, so count the values, not the final number. A while loop checks its condition before each run, so it may run zero times. A do while loop checks after the body, so it always runs at least once. Foreach visits every element of an array. Break leaves the loop immediately. Continue skips the rest of this round and jumps to the next.",
+    "subtitle": "Repeat a block. Count the runs carefully.",
+    "title": "Loops"
+  },
+  {
+    "bullets": [
+      "int[] scores = new int[5];  // five zeros, indexes 0..4",
+      "int[] shots = {1, 0, 1};  // with values",
+      "shots[0] = 9;  // first element has index 0",
+      "shots.Length = 3  // number of elements, no brackets",
+      "Last index = Length - 1",
+      "shots[3] → IndexOutOfRangeException (crash)"
+    ],
+    "narration": "Arrays. Create one with new int square brackets five, and you get five zeros, at indexes zero to four. Or create one with values already inside curly braces. The first element always has index zero. That is a favourite fill in the blank: array indexes in C sharp start from zero. Length gives the number of elements, and notice, Length has no brackets after it. Trap alert: Length is the count, not the last index. The last index is Length minus one. So an array of five elements has valid indexes zero to four, and reading index five crashes at runtime with an Index Out Of Range Exception. So loop while i is less than Length, never less than or equal.",
+    "subtitle": "Zero-indexed. Last index is Length minus one.",
+    "title": "Arrays"
+  },
+  {
+    "bullets": [
+      "string s = \"VR\";   s.Length = 2   s[0] = 'V'",
+      "s + \" game\" = \"VR game\"  // concatenation",
+      "s == \"VR\" → true   •   s.ToLower() = \"vr\"",
+      "Interpolation: $\"Score: {score}\"",
+      "static int Add(int a, int b) { return a + b; }",
+      "static void Greet(string name)  // void = returns nothing",
+      "Scope: a variable lives only inside its { } braces"
+    ],
+    "narration": "Strings first. A string has a Length, just like an array, so the string V R has length two. You can index it too: s square brackets zero is the character capital V. Plus joins strings, called concatenation. Double equals compares them, To Lower lowercases, and interpolation drops a variable into the text. Now methods. A method is a named, reusable block of code, and its main purpose, in portal words, is to organize code into reusable blocks. Read the signature left to right: static, then the return type, then the name, then the parameters, which are the inputs. Void means it returns nothing. A non void method must return a value on every path. And scope: a variable declared inside curly braces exists only inside those braces. Best way to keep code clean and modular? Create methods for repeated tasks.",
+    "subtitle": "Text behaves like an array of characters.",
+    "title": "Strings + methods"
+  },
+  {
+    "bullets": [
+      "int a = 7 / 2;  →  3",
+      "double d = 7 / 2.0;  →  3.5",
+      "int r = 17 % 5;  →  2",
+      "int x = 5; x += 3;  →  x is 8",
+      "int i = 5; i++;  →  i is 6",
+      "bool b = (3 > 2) && (1 > 2);  →  false",
+      "(int)3.9  →  3"
+    ],
+    "narration": "Predict the output, the exact style your exam uses. Pause on each one and say the answer out loud. Int a equals seven divided by two. Three, integer division. Double d equals seven divided by two point zero. Three point five, because one operand is a double. Seventeen mod five. Two, the remainder. X starts at five, x plus equals three. X is eight. I starts at five, i plus plus. I is six. Three greater than two, and, one greater than two. True and false gives false, because and needs both sides true. Casting three point nine to int. Three.",
+    "subtitle": "Say each answer before you read the right side.",
+    "title": "Predict the output"
+  },
+  {
+    "bullets": [
+      "Unity scripting language?  →  C#",
+      "Repeat a block multiple times?  →  loop",
+      "Decision-making keyword?  →  if",
+      "7 / 2 = ?  →  3   •   17 % 5 = ?  →  2",
+      "First array index?  →  0   •   Last index?  →  Length - 1",
+      "Method returns nothing?  →  void",
+      "Clean, modular code?  →  methods for repeated tasks"
+    ],
+    "narration": "Rapid recall. Pause after each question and answer out loud. Which language is primarily used for Unity scripting? C sharp. Which structure executes a block multiple times? A loop. Which keyword defines a decision making block? If. Seven divided by two? Three. Seventeen mod five? Two. How do you check a number is even? N mod two double equals zero. First index of an array? Zero. Last index? Length minus one. What does Length give you? The number of elements. Which loop always runs at least once? Do while. Break versus continue? Break leaves the loop, continue skips to the next round. A method that returns nothing has which return type? Void. And the best way to keep code clean and modular? Create methods for repeated tasks. Episode three takes this C sharp into Unity: scripting, lifecycle and Prefabs.",
+    "subtitle": "Pause the video. Answer out loud. Then check.",
+    "title": "Rapid recall"
+  }
+]
