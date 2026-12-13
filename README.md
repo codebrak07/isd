@@ -30,3 +30,18 @@ an `.mp3` (audio-only, for walking revision).
 - Condensed teaching scripts, not a verbatim reading of any course material.
 - Coding questions still need write-it-yourself practice; audio teaches the
   patterns, not the typing.
+
+## Watch
+
+The videos live in the [`videos/`](videos/) folder in this repo — click any
+file to play it on GitHub. Audio (`.mp3`) versions and downloadable copies of
+everything are in the
+[v1.0 release](https://github.com/codebrak07/isd/releases/tag/v1.0).
+
+- [Episode 1 — VR and Unity](videos/IED-Episode-1-VR-and-Unity.mp4)
+- [Episode 2 — CSharp Coding](videos/IED-Episode-2-CSharp-Coding.mp4)
+- [Episode 3 — Unity Scripting Prefabs](videos/IED-Episode-3-Unity-Scripting-Prefabs.mp4)
+- [Episode 4 — RL Qlearning Taxi](videos/IED-Episode-4-RL-Qlearning-Taxi.mp4)
+- [Episode 5 — MLAgents PPO](videos/IED-Episode-5-MLAgents-PPO.mp4)
+- [Episode 6 — Imitation Cardboard Blender](videos/IED-Episode-6-Imitation-Cardboard-Blender.mp4)
+- [Episode 7 — RapidFire 40 MCQs](videos/IED-Episode-7-RapidFire-40-MCQs.mp4)
